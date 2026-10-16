@@ -81,11 +81,13 @@ ffcz -f -i original.dat -e decomp.dat -z comp.dat -M REL 1e-3 -F REL 1e-3 -3 512
 ## Citation
 If you use FFCz, please cite:
 ```
-@article{ren2026ffcz,
-  title={FFCz: Fast Fourier Correction for Spectrum-Preserving Lossy Compression of Scientific Data},
-  author={Ren, Congrong and Underwood, Robert and Di, Sheng and Kutay, Emrecan and Lukic, Zarija and Yener, Aylin and Cappello, Franck and Guo, Hanqi},
-  journal={arXiv preprint arXiv:2601.01596},
-  year={2026}
+@inproceedings{ren2026ffcz,
+  title={{FFCz}: Fast Fourier Correction for Spectrum-Preserving Lossy Compression of Scientific Data},
+  author={Ren, Congrong and Underwood, Robert and Di, Sheng and Kutay, Emrecan and Luki{\'c}, Zarija and Yener, Aylin and Cappello, Franck and Guo, Hanqi},
+  booktitle={2026 IEEE International Parallel and Distributed Processing Symposium (IPDPS)},
+  pages={130--143},
+  year={2026},
+  organization={IEEE}
 }
 ```
 
